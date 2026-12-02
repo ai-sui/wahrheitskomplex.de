@@ -207,6 +207,15 @@ export const chronik: ChronikEintrag[] = [
     themen: ['DSA & NetzDG'],
   },
   {
+    date: '2026-02-24',
+    region: 'DE',
+    title: 'Siegburger Konsens soll Beutelsbacher Konsens ersetzen',
+    description:
+      'In Siegburg (NRW) stellen Lehrerinitiativen zusammen mit der Stadt und den Landeszentralen für politische Bildung einen „Siegburger Konsens" vor, der dem Beutelsbacher Konsens von 1976 ein viertes Prinzip voranstellt: Lehrkräfte sollen sich aktiv gegen Demokratiefeindlichkeit und Extremismus positionieren. Die alten drei Prinzipien (Überwältigungsverbot, Kontroversitätsgebot, Schülerorientierung) werden umgedeutet. Härings Lesart: das Verbot, Schüler zu indoktrinieren, wird ins Gegenteil verkehrt, eingebettet in die Jubiläumskampagne „#nichtneutral" der Landeszentralen.',
+    themen: ['DSA & NetzDG'],
+    haeringLink: 'https://norberthaering.de/propaganda-zensur/siegburger-konsens/',
+  },
+  {
     date: '2026-03',
     region: 'USA',
     title: 'US-Außenministerium schließt Vergleich mit Zensur-Klägern',
@@ -567,6 +576,16 @@ export const chronik: ChronikEintrag[] = [
     imageCreditUrl: 'https://x.com/benungeskriptet',
   },
   {
+    date: '2026-11-05',
+    region: 'DE',
+    title: 'Gemeinde Auenwald schließt Bürgermeisterkandidaten per Verfassungsschutz-Dossier aus',
+    description:
+      'Der Wahlausschuss der Gemeinde Auenwald (Rems-Murr-Kreis) stellt am 2. November die Nichtwählbarkeit des parteilosen Bürgermeisterkandidaten Michael Kraski fest, gestützt auf einen Hinweis des Verfassungsschutzes, den der Ausschuss nur einsehen durfte. Kraski wurde nicht angehört und erfuhr nicht, was ihm vorgeworfen wird; er vermutet Zusammenhang mit seiner Kritik an Corona-Maßnahmen. Er kündigt an, gegen den Wahlausschluss vorzugehen.',
+    themen: ['DSA & NetzDG'],
+    haeringLink: 'https://norberthaering.de/news/auenwald-michael-kraski/',
+    featured: true,
+  },
+  {
     date: '2026-11-09',
     region: 'DE',
     title: 'Häring-Stellungnahme vor dem Landtag Thüringen zum 9. Medienstaatsvertrag',
@@ -574,6 +593,54 @@ export const chronik: ChronikEintrag[] = [
       'Der Medienausschuss des Thüringer Landtags lädt Norbert Häring zur Anhörung über den Entwurf des Neunten Medienänderungsstaatsvertrags (Digitale-Medien-Staatsvertrag, Teil 1). Härings Langfassung zu § 109a MStV: Der Entwurf legalisiert nachträglich die seit 2021 laufende KI-gestützte Internetdurchforstung der Landesmedienanstalten (KIVI) und die Weiterleitung von Auffälligem an Polizei und Verfassungsschutz. Beispielfälle: Multipolar, Ben Berndt, Alexander Wallasch; Prüfkosten von 800 Euro pro Artikel bei Apolut; dreimonatige Speicherung geprüfter Beiträge in Hessen auch ohne Verstoß. Forderungen: Inhalte ohne festgestellten Verstoß sofort löschen, keine Meldungen an Verfassungsschutzbehörden, Ermächtigung auf nur für Erwachsene zugängliche Inhalte wie Pornografie und drastische Gewalt begrenzen.',
     themen: ['DSA & NetzDG'],
     haeringLink: 'https://norberthaering.de/propaganda-zensur/lt-thueringen-lang/',
+    featured: true,
+  },
+  {
+    date: '2026-11-17',
+    region: 'DE',
+    title: 'Rundfunkkommission hebelt Einstimmigkeit beim Neunten Medienstaatsvertrag aus',
+    description:
+      'Nach der Ablehnung im Medienausschuss des sachsen-anhaltischen Landtags am 12. November beschließt die Rundfunkkommission der Länder am 17. November, den Entwurf des 9. Medienänderungsstaatsvertrags so umzugestalten, dass er ohne Ratifizierung durch alle Landesparlamente in Kraft treten kann. Der Beschluss wurde zunächst kaum öffentlich berichtet.',
+    themen: ['DSA & NetzDG'],
+    haeringLink: 'https://norberthaering.de/propaganda-zensur/rundfunkkommission/',
+    featured: true,
+  },
+  {
+    date: '2026-11-17',
+    region: 'DE',
+    title: 'US-Außenministerium protestiert gegen DMStV-Pflicht zur Bevorzugung staatlich ausgewählter Medien',
+    description:
+      'Das US-Außenministerium nimmt zum Diskussionsentwurf des Digitale-Medien-Staatsvertrags (Teil 2) der Bundesländer kritisch Stellung. Der Entwurf würde Plattformen verpflichten, mindestens 20 Prozent ihrer Inhalte aus Angeboten behördlich ausgewählter Medienhäuser zu nehmen, für KI-Systeme sollen ähnliche Vorgaben gelten. Die USA befürchten standpunktbasierte Zensur, Nachteile für unabhängige Journalisten und Nachahmung durch autoritäre Regime. Häring rechnet damit, dass sich die Medienanstalten gegen die US-Regierung kaum durchsetzen können, weil die wichtigsten Plattformen US-basiert sind.',
+    themen: ['DSA & NetzDG'],
+    haeringLink: 'https://norberthaering.de/propaganda-zensur/dmstv2-us-stellungnahme/',
+    featured: true,
+  },
+  {
+    date: '2026-11-17',
+    region: 'EU',
+    title: 'EU-Rat setzt irischen Blogger Chay Bowes auf Russland-Sanktionsliste',
+    description:
+      'Die EU-Außenminister setzen den irischen Blogger und RT-Korrespondenten Chay Bowes auf Grundlage des Propaganda-Regelwerks auf eine Sanktionsliste. Sein Vermögen wird eingefroren, niemand darf ihm Geld, Essen oder Arbeit geben. Die Sanktionsbegründung wird nicht öffentlich belegt. Der Fall reiht sich in die Sanktionen gegen Jacques Baud und Hüseyin Dogru ein.',
+    themen: ['Ukraine & NATO', 'DSA & NetzDG'],
+    haeringLink: 'https://norberthaering.de/propaganda-zensur/chay-bowes/',
+  },
+  {
+    date: '2026-11-19',
+    region: 'EU',
+    title: 'Europäischer Statistikwettbewerb fragt NATO-konforme „Nachrichtenkompetenz" ab',
+    description:
+      'Beim Europäischen Statistikwettbewerb 2026/27 organisiert das Statistische Bundesamt die nationale Vorrunde mit den Partnern Journalismus macht Schule e.V. und Spreuweizen. Schülerfragen zur „Nachrichtenkompetenz" setzen laut Häring Narrative von Regierung, NATO und EU als Maßstab für Desinformation; Kritik an etablierten Institutionen wird als verdächtig markiert. Prebunking-Konzepte werden eingesetzt.',
+    themen: ['Ukraine & NATO'],
+    haeringLink: 'https://norberthaering.de/propaganda-zensur/europ-statistikwettbewerb/',
+  },
+  {
+    date: '2026-11-26',
+    region: 'DE',
+    title: 'Druckhaus VRM kündigt unter SPD- und Gewerkschaftsdruck Druckvertrag für „Nius"',
+    description:
+      'Nach öffentlichem Druck vor allem von Sozialdemokraten und Gewerkschaftern kündigt die mittelständische Druckerei VRM den Druckauftrag für die rechte Wochenzeitung Nius. Als Kollateralschaden trifft es auch die linke Tageszeitung junge Welt. Häring liest den Vorgang als Wiederholung der Methode des Bismarckschen Sozialistengesetzes, die damals scheiterte.',
+    themen: ['Hass und Hetze', 'DSA & NetzDG'],
+    haeringLink: 'https://norberthaering.de/propaganda-zensur/spd-druckimperium/',
     featured: true,
   },
 ];

@@ -7,7 +7,7 @@ import RelationsDiagram from '../../components/RelationsDiagram.astro';
 import { withBase } from '../../utils/url';
 
 const actors = (await getCollection('actors')).sort(
-  (a, b) => (a.data.order ?? 100) - (b.data.order ?? 100),
+  (a, b) => a.data.name.localeCompare(b.data.name, 'de'),
 );
 
 const itemListSchema = {

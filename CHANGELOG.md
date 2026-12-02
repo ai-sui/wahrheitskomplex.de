@@ -29,6 +29,59 @@ zwischenzeitlich gepushten Commits anderer.
 
 ## Runden
 
+### 02.12.2026 – Norbert-Runde 22 (3 NGOs, 7 Chronik-Einträge, alphabetische Portrait-Sortierung)
+
+Backup-Tag: `backup-pre-norbert-runde22-20261202-121052`
+
+Eingeflossene Mail (2.12., 09:36): Norbert liefert nach Abgleich
+mit seinem Blog eine Sammelliste des Rückstands. Drei neue NGO-
+Porträts, sieben neue Chronik-Einträge, plus die Frage nach
+alphabetischer Sortierung der Porträts.
+
+Umgesetzt:
+
+- **Drei neue Akteurs-Porträts**, alle fulltext: true:
+  - [`src/content/actors/a4e.md`](src/content/actors/a4e.md) —
+    Alliance4Europe (A4E), order 190, München. Themen DSA & NetzDG +
+    Ukraine & NATO. Koordiniert das Counter Disinformation Network,
+    verbreitet DISARM, personelle Überschneidung mit DISARM
+    Foundation (Omri Preiss).
+  - [`src/content/actors/cemas.md`](src/content/actors/cemas.md) —
+    CeMAS, order 150, Berlin. Themen Hass und Hetze + DSA & NetzDG +
+    Ukraine & NATO. Monitoring-Think-Tank, Landecker-finanziert,
+    Hauptgegner AfD, Schwerpunkt Antisemitismus-Framing.
+  - [`src/content/actors/ccnow.md`](src/content/actors/ccnow.md) —
+    Covering Climate Now (CCNow), order 200, Washington D.C.
+    Journalisten-Netzwerk mit über 500 Medienpartnern, Finanzierung
+    über FCG als Durchleitungsstation.
+- **Portrait-Übersicht alphabetisch sortiert** in
+  [`src/pages/portraits/index.astro`](src/pages/portraits/index.astro):
+  `localeCompare('de')` statt sort-by-order. Startseiten-Karussell
+  bleibt bei kuratierter Reihenfolge nach order (HAUPTKARTEN=8).
+  Hybrid-Lösung auf Ralphs Entscheidung, Norberts Nachfrage.
+- **Sieben neue Chronik-Einträge** in
+  [`src/data/chronik.ts`](src/data/chronik.ts), chronologisch
+  einsortiert:
+  - 24.02.2026 Siegburger Konsens (Rückdatierung, kein featured)
+  - 05.11.2026 Auenwald / Wahlausschluss per VS-Dossier → featured
+  - 09.11.2026 war bereits als Thüringen-Stellungnahme drin (Runde 21)
+  - 17.11.2026 Rundfunkkommission hebelt Einstimmigkeit beim 9. MStV
+    aus → featured
+  - 17.11.2026 US-Außenministerium protestiert gegen DMStV-2 →
+    featured
+  - 17.11.2026 EU-Rat sanktioniert Chay Bowes (Chronik only, reiht
+    sich in Dogru/Baud ein)
+  - 19.11.2026 Europäischer Statistikwettbewerb mit NATO-
+    „Nachrichtenkompetenz" (Chronik only, Nische)
+  - 26.11.2026 VRM-Druckhaus kündigt Vertrag für Nius → featured
+
+Vier featured, drei nur Chronik. Ralph-Entscheidung auf Vorschlag:
+featured sind Einträge mit strukturellem Gewicht (Rundfunk­kommission,
+US-Protest) oder klarem Skandalwert (Auenwald, Nius). Nicht featured
+die Nischenbeiträge (Statistikwettbewerb) oder in bestehende Reihen
+eingebettete Einzelfälle (Chay Bowes) sowie die Rückdatierung
+(Siegburger Konsens).
+
 ### 15.11.2026 – Norbert-Runde 21 (CIR, EU DisinfoLab, Thüringen-Stellungnahme)
 
 Backup-Tag: `backup-pre-norbert-runde21-20261115-203201`
