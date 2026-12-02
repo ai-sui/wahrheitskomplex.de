@@ -5,17 +5,24 @@ import { recherchen } from '../data/recherchen';
 import { breadcrumbList } from '../utils/seo';
 
 const bc = breadcrumbList(Astro.site, [{ name: 'Recherchen', path: '/recherchen' }]);
+
+const zahlwoerter = [
+  'Null', 'Ein', 'Zwei', 'Drei', 'Vier', 'Fünf', 'Sechs', 'Sieben',
+  'Acht', 'Neun', 'Zehn', 'Elf', 'Zwölf',
+];
+const anzahl = recherchen.length;
+const anzahlWort = zahlwoerter[anzahl] ?? String(anzahl);
 ---
 
 <BaseLayout
   title="Recherchen"
-  description="Sechs Recherche-Beispiele aus dem Buch „Der Wahrheitskomplex“ — Behauptung, Aktenlage, Quellen. Mit Verweis auf den Porträts der Akteure und die Tiefenartikel auf norberthaering.de."
+  description={`${anzahlWort} Recherche-Beispiele aus dem Buch „Der Wahrheitskomplex“ — Behauptung, Aktenlage, Quellen. Mit Verweis auf die Porträts der Akteure und die Tiefenartikel auf norberthaering.de.`}
   jsonLd={bc}
 >
   <section class="container-page py-12 md:py-16">
     <p class="meta-label text-accent mb-3">Recherchen</p>
     <h1 class="font-serif text-3xl md:text-4xl leading-tight mb-4 max-w-3xl">
-      Sechs Beispiele, in denen sich Diskurs und Aktenlage trennen.
+      {anzahlWort} Beispiele, in denen sich Diskurs und Aktenlage trennen.
     </h1>
     <p class="max-w-2xl text-ink-soft text-lg leading-relaxed">
       Jede Karte zeigt eine wiederkehrende Behauptung, die Aktenlage dahinter
