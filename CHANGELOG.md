@@ -29,6 +29,19 @@ zwischenzeitlich gepushten Commits anderer.
 
 ## Runden
 
+### 03.12.2026 – VRM-Titel nachgezogen
+
+Backup-Tag: `backup-pre-haering-20261203-160001`
+
+Norbert hat den Titel zum VRM-Druckhaus-Eintrag (26.11.) präziser
+gewünscht. Alt: „Druckhaus VRM kündigt unter SPD- und Gewerkschafts-
+druck Druckvertrag für „Nius"". Neu: „Druckhaus VRM kündigt nach
+Kampagne von SPD und Gewerkschaften Vertrag mit „Nius" (zu viel
+Druck)". Nur das title-Feld in [`src/data/chronik.ts`](src/data/chronik.ts)
+geändert, Description und Link unberührt. Bebilderung der Einträge
+VRM und Auenwald steht aus, weil die Screenshot-Anhänge noch nicht
+vorliegen.
+
 ### 02.12.2026 – Norbert-Runde 22 (3 NGOs, 7 Chronik-Einträge, alphabetische Portrait-Sortierung)
 
 Backup-Tag: `backup-pre-norbert-runde22-20261202-121052`

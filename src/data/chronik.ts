@@ -636,7 +636,7 @@ export const chronik: ChronikEintrag[] = [
   {
     date: '2026-11-26',
     region: 'DE',
-    title: 'Druckhaus VRM kündigt unter SPD- und Gewerkschaftsdruck Druckvertrag für „Nius"',
+    title: 'Druckhaus VRM kündigt nach Kampagne von SPD und Gewerkschaften Vertrag mit „Nius" (zu viel Druck)',
     description:
       'Nach öffentlichem Druck vor allem von Sozialdemokraten und Gewerkschaftern kündigt die mittelständische Druckerei VRM den Druckauftrag für die rechte Wochenzeitung Nius. Als Kollateralschaden trifft es auch die linke Tageszeitung junge Welt. Häring liest den Vorgang als Wiederholung der Methode des Bismarckschen Sozialistengesetzes, die damals scheiterte.',
     themen: ['Hass und Hetze', 'DSA & NetzDG'],
