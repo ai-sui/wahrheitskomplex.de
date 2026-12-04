@@ -62,6 +62,23 @@ Umgesetzt:
   (3744×5472) wäre naheliegend, wurde aber von Norbert nicht explizit
   gewünscht; ich frage per Mail nach, bevor ich tausche.
 
+**Nachtrag 04.12., 09:30**: Nach Rückmeldung von Sui, dass die
+Buch-Seite den offiziellen Verlags-Klappentext mit Cover trägt und
+das Avatar daneben Teil derselben Einheit ist, bleibt der aktuelle
+s/w-Avatar unverändert. Für das Lg-Nguyen-Portrait gibt es auf der
+Site keinen sinnvollen alternativen Platz; die Portrait-Frage ist
+damit erledigt.
+
+**Nachtrag 04.12., 09:35 — Bild Rundfunkkommission**: Norbert hat
+den fehlenden Screenshot zur Rundfunkkommission nachgeschickt (Kopf
+der Seite der Landesregierung Rheinland-Pfalz: Wappen, Schriftzug
+„Rundfunkkommission der Länder", Konferenzraum). Als
+`rundfunkkommission.jpg` (141 KB, aus 510 KB PNG konvertiert) in
+[`public/chronik-thumbs/`](public/chronik-thumbs/) abgelegt und am
+Rundfunkkommissions-Eintrag (17.11.) als `thumb` plus `imageCredit`
+eingehängt. Damit haben jetzt alle vier featured Einträge aus Runde
+22 eine Bebilderung.
+
 ### 03.12.2026 – VRM-Titel nachgezogen
 
 Backup-Tag: `backup-pre-haering-20261203-160001`

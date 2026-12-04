@@ -44,6 +44,7 @@ export const thumbManifest = {
     "eugh-rtdeutsch.jpg",
     "landesmedienanstalten-stempel.jpg",
     "nius-wir-drucken-weiter.jpg",
+    "rundfunkkommission.jpg",
     "truth-on-stage.jpg",
     "us-botschaft-dmstv2.png",
     "westend-offener-brief.jpg",

@@ -605,6 +605,8 @@ export const chronik: ChronikEintrag[] = [
       'Nach der Ablehnung im Medienausschuss des sachsen-anhaltischen Landtags am 12. November beschließt die Rundfunkkommission der Länder am 17. November, den Entwurf des 9. Medienänderungsstaatsvertrags so umzugestalten, dass er ohne Ratifizierung durch alle Landesparlamente in Kraft treten kann. Der Beschluss wurde zunächst kaum öffentlich berichtet.',
     themen: ['DSA & NetzDG'],
     haeringLink: 'https://norberthaering.de/propaganda-zensur/rundfunkkommission/',
+    thumb: '/chronik-thumbs/rundfunkkommission.jpg',
+    imageCredit: 'Screenshot: Rundfunkkommission der Länder (Landesregierung Rheinland-Pfalz)',
     featured: true,
   },
   {
