@@ -29,6 +29,39 @@ zwischenzeitlich gepushten Commits anderer.
 
 ## Runden
 
+### 04.12.2026 – Norbert-Runde 23 (Bebilderung der Featured-Chronik)
+
+Backup-Tag: `backup-pre-haering-20261204-075609`
+
+Eingeflossene Mail (3.12., 15:04): Norbert bestätigt den neuen
+VRM-Titel (ist seit 3.12. drin) und schickt vier Screenshots als
+Bildvorschläge für die vier featured Chronik-Einträge aus Runde 22.
+Für Auenwald liegen zwei Varianten bei (Deutschland-Karte mit Punkt,
+Gemeindewappen mit Wildschwein). Zusätzlich im Anhang: ein neues
+Farb-Portrait von Lg Nguyen, das er für sein eigenes Bild auf der
+Site anbietet.
+
+Umgesetzt:
+
+- **Drei Chronik-Thumbs** nach [`public/chronik-thumbs/`](public/chronik-thumbs/):
+  - `auenwald-wappen.png` (Gemeindewappen, 76 KB) für den
+    Auenwald-Eintrag am 05.11. Die Deutschland-Karte wurde nicht
+    genommen, weil sie zu generisch ist und keinen Lokalbezug trägt.
+  - `nius-wir-drucken-weiter.jpg` (Nius-Titelseite mit Stempel,
+    145 KB, aus 491 KB PNG komprimiert) für den VRM-Eintrag am 26.11.
+  - `us-botschaft-dmstv2.png` (Header der US-Botschaft-Stellungnahme,
+    96 KB) für den DMStV-Protest am 17.11.
+- **Drei Chronik-Einträge** in [`src/data/chronik.ts`](src/data/chronik.ts)
+  um `thumb` und `imageCredit` erweitert. Der vierte featured-Eintrag
+  (Rundfunkkommission am 17.11.) bleibt ohne Bild, weil Norbert keinen
+  Screenshot mitgeschickt hat.
+- **Portrait-Austausch zurückgestellt**: Das aktuelle
+  [`public/haering-portrait.jpg`](public/haering-portrait.jpg) (s/w,
+  800×1169, Mai 2026) wird in [`src/components/BookSection.astro`](src/components/BookSection.astro)
+  verwendet. Ein Tausch gegen das Farb-Portrait von Lg Nguyen
+  (3744×5472) wäre naheliegend, wurde aber von Norbert nicht explizit
+  gewünscht; ich frage per Mail nach, bevor ich tausche.
+
 ### 03.12.2026 – VRM-Titel nachgezogen
 
 Backup-Tag: `backup-pre-haering-20261203-160001`

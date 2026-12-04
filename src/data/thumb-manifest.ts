@@ -38,11 +38,14 @@ export const thumbManifest = {
     "jmKAuP1E2jA.jpg"
   ],
   "chronikThumbs": [
+    "auenwald-wappen.png",
     "berndt-klage.jpg",
     "brandenburg-haft.jpg",
     "eugh-rtdeutsch.jpg",
     "landesmedienanstalten-stempel.jpg",
+    "nius-wir-drucken-weiter.jpg",
     "truth-on-stage.jpg",
+    "us-botschaft-dmstv2.png",
     "westend-offener-brief.jpg",
     "who-climate-health.jpg"
   ]

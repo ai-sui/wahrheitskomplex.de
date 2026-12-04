@@ -583,6 +583,8 @@ export const chronik: ChronikEintrag[] = [
       'Der Wahlausschuss der Gemeinde Auenwald (Rems-Murr-Kreis) stellt am 2. November die Nichtwählbarkeit des parteilosen Bürgermeisterkandidaten Michael Kraski fest, gestützt auf einen Hinweis des Verfassungsschutzes, den der Ausschuss nur einsehen durfte. Kraski wurde nicht angehört und erfuhr nicht, was ihm vorgeworfen wird; er vermutet Zusammenhang mit seiner Kritik an Corona-Maßnahmen. Er kündigt an, gegen den Wahlausschluss vorzugehen.',
     themen: ['DSA & NetzDG'],
     haeringLink: 'https://norberthaering.de/news/auenwald-michael-kraski/',
+    thumb: '/chronik-thumbs/auenwald-wappen.png',
+    imageCredit: 'Wappen der Gemeinde Auenwald',
     featured: true,
   },
   {
@@ -613,6 +615,8 @@ export const chronik: ChronikEintrag[] = [
       'Das US-Außenministerium nimmt zum Diskussionsentwurf des Digitale-Medien-Staatsvertrags (Teil 2) der Bundesländer kritisch Stellung. Der Entwurf würde Plattformen verpflichten, mindestens 20 Prozent ihrer Inhalte aus Angeboten behördlich ausgewählter Medienhäuser zu nehmen, für KI-Systeme sollen ähnliche Vorgaben gelten. Die USA befürchten standpunktbasierte Zensur, Nachteile für unabhängige Journalisten und Nachahmung durch autoritäre Regime. Häring rechnet damit, dass sich die Medienanstalten gegen die US-Regierung kaum durchsetzen können, weil die wichtigsten Plattformen US-basiert sind.',
     themen: ['DSA & NetzDG'],
     haeringLink: 'https://norberthaering.de/propaganda-zensur/dmstv2-us-stellungnahme/',
+    thumb: '/chronik-thumbs/us-botschaft-dmstv2.png',
+    imageCredit: 'Screenshot: US-Botschaft Deutschland',
     featured: true,
   },
   {
@@ -641,6 +645,8 @@ export const chronik: ChronikEintrag[] = [
       'Nach öffentlichem Druck vor allem von Sozialdemokraten und Gewerkschaftern kündigt die mittelständische Druckerei VRM den Druckauftrag für die rechte Wochenzeitung Nius. Als Kollateralschaden trifft es auch die linke Tageszeitung junge Welt. Häring liest den Vorgang als Wiederholung der Methode des Bismarckschen Sozialistengesetzes, die damals scheiterte.',
     themen: ['Hass und Hetze', 'DSA & NetzDG'],
     haeringLink: 'https://norberthaering.de/propaganda-zensur/spd-druckimperium/',
+    thumb: '/chronik-thumbs/nius-wir-drucken-weiter.jpg',
+    imageCredit: 'Montage: Nius-Titelseite mit Stempel „Wir drucken weiter!"',
     featured: true,
   },
 ];
